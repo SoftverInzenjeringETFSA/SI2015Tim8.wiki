@@ -1,0 +1,1 @@
+Dobrodošli na Wiki za projekat na predmetu Softver Inžinjering tima 8.
