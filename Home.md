@@ -4,7 +4,7 @@ Tema: Multi Level Marketing
 
 
 
-**Projektni zadatak 1: **
+Projektni zadatak 1: 
 
 -[Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/wiki/Intervju)
 
