@@ -5,6 +5,6 @@ Tema: Multi Level Marketing
 Resursi
 
 
-Task 1: [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/wiki/Intervju)
+Projektni zadatak 1: [Intervju](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/wiki/Intervju)
 
-Task 2: [Ponuda](#)
+                     [Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Ponuda.pdf)
