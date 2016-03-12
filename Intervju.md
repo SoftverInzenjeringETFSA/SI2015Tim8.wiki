@@ -6,7 +6,7 @@ Tim8
 
 -Mi se bavimo prodajom kozmetičkih proizvoda. Za sada imamo 2 nivoa, standardni prodavači i regionalni menadžeri. I prodavači i regionalni menadžeri prodaju naše proizvode, a svoje kupce pronalaze preko kataloga i sličnih načina. Regionalni menadžeri imaju svoje prodavače, odnosno prodavače koji se nalaze ispod njih, čiji profit dijele. Dio profita prodavača dobija i regionalni menadžer.
  
-**[Q]Dakle funkcioniše na standardan način, regionalni menadžeri dobijaju bonuse za trgovinu koju obavljaju ljudi ispod njih po hijerarhijskom nivou. Ko sve može da regrutuje nove prodavače, da li samo regionalni menadžeri, ili i sami prodavači koji su već uključeni  u sistem tako da oni budu na hijerarhijskom nivou ispod njih? U firmama koje imaju sličnu politiku trgovanja često se desi da se na preporuku nekog od prodavača zaposli novi radnik i bude postavljen na hijerarhijski nivo ispod prodavača koji ga je regrutovao.**   <---
+**[Q]Dakle funkcioniše na standardan način sa 2 nivoa. Ko sve može da regrutuje nove prodavače, da li samo regionalni menadžeri, ili i sami prodavači koji su već uključeni  u sistem tako da oni budu na hijerarhijskom nivou ispod njih? U firmama koje imaju sličnu politiku trgovanja često se desi da se na preporuku nekog od prodavača zaposli novi radnik i bude postavljen na hijerarhijski nivo ispod prodavača koji ga je regrutovao.** 
 
 -Mi nemamo razrađenu hijerarhiju više od 2 nivoa, tako da u principu ako se desi da novi prodavač regrutuje nekog novog, taj novi zaposlenik se zapravo dodjeljuje regionalnom menadžeru za koga radi i prodavač koji je preporučio. U svakom slučaju, prodavač mora imati svog nadređenog regionalnog menadžera, dok su svi regionalni menadžeri u vrhu, pripadaju centrali, odnosno vrhu stabla.
  
