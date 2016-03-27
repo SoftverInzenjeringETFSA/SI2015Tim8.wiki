@@ -11,3 +11,7 @@ Projektni zadatak 1:
 -[Intervju (pdf verzija)] (https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Intervju.pdf)
 
 -[Ponuda](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Ponuda.pdf)
+
+Projektni zadatak 2:
+
+-[SRS](#)
