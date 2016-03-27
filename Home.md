@@ -14,4 +14,4 @@ Projektni zadatak 1:
 
 Projektni zadatak 2:
 
--[SRS](#)
+-[SRS](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/DEMSolutions%20-%20SRS.pdf)
