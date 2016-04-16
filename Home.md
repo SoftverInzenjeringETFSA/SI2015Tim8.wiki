@@ -17,3 +17,8 @@ Projektni zadatak 2:
 -[SRS v1.0](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/DEMSolutions-SRSv1.0.pdf)
 
 -[SRS v1.1](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/DEMSolutions-SRSv1.1.pdf)
+
+Projektni zadatak 3: 
+
+-[Specifikacija korisničkog interfejsa](#)
+-[Dokument dizajna sistema](#)
