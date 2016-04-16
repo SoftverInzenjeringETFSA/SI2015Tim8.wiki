@@ -21,4 +21,5 @@ Projektni zadatak 2:
 Projektni zadatak 3: 
 
 -[Specifikacija korisničkog interfejsa](#)
+
 -[Dokument dizajna sistema](#)
