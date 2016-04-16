@@ -20,6 +20,6 @@ Projektni zadatak 2:
 
 Projektni zadatak 3: 
 
--[Specifikacija korisničkog interfejsa](#)
+-[Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/User%20Interface%20Specification.pdf)
 
--[Dokument dizajna sistema](#)
+-[Dokument dizajna sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Dokument%20dizajna%20sistema.pdf)
