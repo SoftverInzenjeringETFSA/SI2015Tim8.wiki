@@ -25,4 +25,5 @@ Projektni zadatak 3:
 -[Dokument dizajna sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Dokument%20dizajna%20sistema.pdf)
 
 Projektni zadatak 4:
--[Uputstvo za instalaciju okruzenja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/UputstvoZaInstalacijuRazvojnogOkruzenja.pdf)
+
+-[Uputstvo za instalaciju okruzenja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/UputstvoZaInstalacijuRazvojnogOkru%C5%BEenja.pdf)
