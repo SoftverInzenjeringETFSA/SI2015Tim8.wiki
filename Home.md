@@ -23,3 +23,6 @@ Projektni zadatak 3:
 -[Specifikacija korisničkog interfejsa](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/User%20Interface%20Specification.pdf)
 
 -[Dokument dizajna sistema](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/Dokument%20dizajna%20sistema.pdf)
+
+Projektni zadatak 4:
+-[Uputstvo za instalaciju okruzenja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/UputstvoZaInstalacijuRazvojnogOkruzenja.pdf)
