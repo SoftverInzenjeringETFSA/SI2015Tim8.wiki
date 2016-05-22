@@ -27,3 +27,7 @@ Projektni zadatak 3:
 Projektni zadatak 4:
 
 -[Uputstvo za instalaciju okruzenja](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/Dokumentacija/UputstvoZaInstalacijuRazvojnogOkru%C5%BEenja.pdf)
+
+Projektni zadatak 5:
+
+-[Instalacija sa uputstvom](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/MLMarketing%20-%20instalacija.zip)
