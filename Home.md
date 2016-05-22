@@ -30,4 +30,4 @@ Projektni zadatak 4:
 
 Projektni zadatak 5:
 
--[Instalacija sa uputstvom](https://github.com/SoftverInzenjeringETFSA/SI2015Tim8/blob/master/MLMarketing%20-%20instalacija.zip)
+-[Instalacija sa uputstvom](/SoftverInzenjeringETFSA/SI2015Tim8/raw/master/MLMarketing%20-%20instalacija.zip)
